@@ -13,8 +13,8 @@ export default function HeroSection() {
                     <motion.h1 initial={{opacity:0 , x:100}} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0 }} transition={{duration:1 , ease:'easeOut' ,delay:0.4}} className="text-text-color text-4xl font-semibold">Discover Products You’ll Love</motion.h1>
                     <motion.p initial={{opacity:0 , y:-100}} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0}} transition={{duration:1 , ease:'easeOut' ,delay:0.6}} className="text-gray-300 text-lg">Shop the latest trends with fast delivery and exclusive deals.</motion.p>
                     <div className="flex flex-row gap-6 items-start m-auto md:m-0">
-                        <a href="#Most-popular" className="cursor-pointer text-[16px] border-main text-main bg-transparent duration-500 transition hover:duration-500 hover:bg-main hover:text-white hover:border-main border w-30  h-12 xl:w-34 xl:h-12 text-center flex justify-center items-center rounded-md">Shop Now</a>    
-                        <Link to="/NewArrival" className="cursor-pointer text-sm h-12 lg:text-[16px] border-main text-white bg-main duration-500 transition hover:duration-500 hover:bg-yellow-600 hover:text-white hover:border-yellow-600 border w-30  lg:w-34 xl:h-12 text-center flex justify-center items-center rounded-md">Browse Products</Link>    
+                        <a href="#Most-popular" className="cursor-pointer text-[16px] border-main text-main bg-transparent duration-500 transition hover:duration-500 hover:bg-main hover:text-white hover:border-main border w-30  h-12 xl:w-34 xl:h-12 text-center flex justify-center items-center rounded-md">Shop Now</a>
+                        <Link to="/NewArrival" className="cursor-pointer text-sm h-12 lg:text-[16px] border-main text-white bg-main duration-500 transition hover:duration-500 hover:bg-yellow-600 hover:text-white hover:border-yellow-600 border w-30  lg:w-34 xl:h-12 text-center flex justify-center items-center rounded-md">Browse Products</Link>
                     </div>
                 </motion.div>
             </motion.section>
