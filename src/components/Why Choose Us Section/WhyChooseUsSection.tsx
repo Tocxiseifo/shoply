@@ -5,7 +5,7 @@ import ShieldIcon from '@mui/icons-material/Shield';
 import HeadsetMicIcon from '@mui/icons-material/HeadsetMic';
 
 //======================Motion=====================
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 
 //======================Data======================
 const features = [

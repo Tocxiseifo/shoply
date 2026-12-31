@@ -16,7 +16,7 @@ import MenuIcon from '@mui/icons-material/Menu';
 import { Link } from 'react-router-dom';
 
 //=====================Motion=====================
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 
 export default function NavBar() {
     const CartBadge = styled(Badge)`

@@ -5,7 +5,7 @@ import useShop from "../../hooks/useShop";
 import { Link } from "react-router-dom";
 
 //==================Motion=================
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 
 export default function CartProductCalculation() {
     //=====================Hook==================

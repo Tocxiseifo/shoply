@@ -11,7 +11,7 @@ import FavoriteIcon from '@mui/icons-material/Favorite';
 import type { Product } from "../../types/prodects";
 
 //=====================Motion=====================
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 
 //=====================Router=====================
 import { Link, useParams } from "react-router-dom";

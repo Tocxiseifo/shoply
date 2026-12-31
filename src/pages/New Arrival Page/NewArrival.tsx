@@ -7,7 +7,7 @@ import FavoriteBorderIcon from '@mui/icons-material/FavoriteBorder';
 import FavoriteIcon from '@mui/icons-material/Favorite';
 
 //=====================Motion=====================
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 
 //=====================Types============
 import type { Product } from "../../types/prodects";
