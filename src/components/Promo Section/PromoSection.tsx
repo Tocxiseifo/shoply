@@ -1,7 +1,8 @@
 //===============Assets=================
-import Shopping from '../../assets/images/woman-with-shopping-bags.jpg';
+import Shopping from '../../assets/images/woman-with-shopping-bags.webp';
 //=====================Motion=====================
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
+import { Link } from "react-router-dom";
 
 export default function PromoSection() {
     return(
@@ -10,7 +11,7 @@ export default function PromoSection() {
                 <motion.h2 initial={{opacity:0 , y:100}} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{duration:1 , ease:'easeOut' ,delay: 1.2}} className="lg:text-5xl text-3xl text-center lg:text-start font-bold text-white mb-4">Special Promotion!</motion.h2>
                 <motion.p initial={{opacity:0 , y:-100}} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{duration:1 , ease:'easeOut' ,delay:1.5}} className="lg:text-lg text-[16px] text-gray-500 mb-6 text-center lg:text-start">Get 20% off on all products. Limited time offer!</motion.p>
                 <div className='flex justify-center lg:justify-start w-full mb-4 lg:mb-0'>
-                    <button className="bg-white text-yellow-400 font-semibold px-6 py-3 rounded-md hover:bg-gray-100  transition duration-300 cursor-pointer">Shop Now</button>
+                    <Link to="/NewArrival" className="bg-white text-yellow-400 font-semibold px-6 py-3 rounded-md hover:bg-gray-100  transition duration-300 cursor-pointer">Shop Now</Link>
                 </div>
             </motion.div>
             <motion.div initial={{opacity:0 , x:100}} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{duration:1 , ease:'easeOut' ,delay:1.5}}  className="lg:w-96 lg:h-80 w-65 md:w-70 overflow-hidden  rounded-lg lg:mr-5  xl:mr-20">
